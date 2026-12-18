@@ -1,0 +1,11 @@
+{
+  "name": "Vox hub",
+  "description": "Arkadaşların sosyalleşip aynı anda video izleyebileceği ve oyun oynayabileceği, koyu füme cam estetikli ve sıfır gereksiz veri depolayan iletişim platformu.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
